@@ -41,4 +41,26 @@
     <string name="vehicle_android_gain_jancar">Jancar\'s firmware sets +%1$d dB on this board.</string>
     <string name="vehicle_board">Board %1$s, sound processor %2$s (detected by LibreHU-service).</string>
     <string name="vehicle_chip_not_supported">Sound processor %1$s (board %2$s): not driven by LibreHU-service yet, its settings stay at the chip defaults.</string>
+    <string name="label_vehicle_volume_limit">Volume limit</string>
+    <string name="desc_vehicle_tone_db">Tone of the head unit sound processor in 1 dB steps, after Android and ViPER (every source). With a ROHM BD37534, each band also has its centre frequency and width (Q), and the loudness its frequency and high cut.</string>
+    <string name="label_vehicle_tone_by_viper">Tone managed by ViPER4Android</string>
+    <string name="desc_vehicle_tone_by_viper">The sound processor\'s tone and loudness stay flat (your values are kept): ViPER\'s equaliser alone shapes the sound, nothing is corrected twice.</string>
+    <string name="label_vehicle_band_freq">Frequency</string>
+    <string name="label_vehicle_band_q">Width (Q)</string>
+    <string name="label_vehicle_loudness_freq">Loudness frequency</string>
+    <string name="label_vehicle_loudness_hicut">Loudness high cut</string>
+    <string name="section_vehicle_subwoofer">Subwoofer</string>
+    <string name="desc_vehicle_subwoofer">Subwoofer output and level. The level starts at the board\'s base as in Jancar\'s firmware (A0 boards −10 dB, A1 boards −5 dB). With a ROHM BD37534: low-pass frequency (or none), phase and what the output carries.</string>
+    <string name="vehicle_filter_off">No filter</string>
+    <string name="label_vehicle_sub_cutoff">Low-pass</string>
+    <string name="label_vehicle_sub_phase">Phase 180°</string>
+    <string name="label_vehicle_sub_output">Output</string>
+    <string name="vehicle_sub_output_lpf">Low-pass</string>
+    <string name="vehicle_sub_output_front">Front copy</string>
+    <string name="vehicle_sub_output_rear">Rear copy</string>
+    <string name="vehicle_trims_hint">Own level of each speaker, on top of balance and fader.</string>
+    <string name="label_vehicle_trim_fl">Front left</string>
+    <string name="label_vehicle_trim_fr">Front right</string>
+    <string name="label_vehicle_trim_rl">Rear left</string>
+    <string name="label_vehicle_trim_rr">Rear right</string>
 </resources>

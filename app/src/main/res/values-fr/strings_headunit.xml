@@ -37,4 +37,26 @@
     <string name="vehicle_android_gain_jancar">Le firmware de Jancar met +%1$d dB sur cette carte.</string>
     <string name="vehicle_board">Carte %1$s, processeur de son %2$s (détectés par LibreHU-service).</string>
     <string name="vehicle_chip_not_supported">Processeur de son %1$s (carte %2$s) : pas encore piloté par LibreHU-service, ses réglages restent ceux par défaut de la puce.</string>
+    <string name="label_vehicle_volume_limit">Volume maximal</string>
+    <string name="desc_vehicle_tone_db">Tonalité du processeur de son de l\'autoradio par pas de 1 dB, après Android et ViPER (toutes les sources). Avec une ROHM BD37534, chaque bande a aussi sa fréquence centrale et sa largeur (Q), et le loudness sa fréquence et son coupe-aigus.</string>
+    <string name="label_vehicle_tone_by_viper">Tonalité gérée par ViPER4Android</string>
+    <string name="desc_vehicle_tone_by_viper">La tonalité et le loudness du processeur de son restent à plat (vos valeurs sont gardées) : l\'égaliseur de ViPER règle seul le son, rien n\'est corrigé deux fois.</string>
+    <string name="label_vehicle_band_freq">Fréquence</string>
+    <string name="label_vehicle_band_q">Largeur (Q)</string>
+    <string name="label_vehicle_loudness_freq">Fréquence du loudness</string>
+    <string name="label_vehicle_loudness_hicut">Coupe-aigus du loudness</string>
+    <string name="section_vehicle_subwoofer">Caisson de basses</string>
+    <string name="desc_vehicle_subwoofer">Sortie et niveau du caisson. Le niveau part de la base de la carte comme le logiciel Jancar (cartes A0 −10 dB, A1 −5 dB). Avec une ROHM BD37534 : fréquence du passe-bas (ou aucun), phase et ce que porte la sortie.</string>
+    <string name="vehicle_filter_off">Sans filtre</string>
+    <string name="label_vehicle_sub_cutoff">Passe-bas</string>
+    <string name="label_vehicle_sub_phase">Phase 180°</string>
+    <string name="label_vehicle_sub_output">Sortie</string>
+    <string name="vehicle_sub_output_lpf">Passe-bas</string>
+    <string name="vehicle_sub_output_front">Copie de l\'avant</string>
+    <string name="vehicle_sub_output_rear">Copie de l\'arrière</string>
+    <string name="vehicle_trims_hint">Niveau propre de chaque haut-parleur, en plus de la balance et du fader.</string>
+    <string name="label_vehicle_trim_fl">Avant gauche</string>
+    <string name="label_vehicle_trim_fr">Avant droit</string>
+    <string name="label_vehicle_trim_rl">Arrière gauche</string>
+    <string name="label_vehicle_trim_rr">Arrière droit</string>
 </resources>
