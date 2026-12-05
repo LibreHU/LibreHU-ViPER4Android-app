@@ -260,4 +260,14 @@
     <string name="bridge_enable">Activé</string>
     <string name="bridge_band">Bande</string>
     <string name="bridge_device">Appareil</string>
+    <string name="notification_title">ViPER4Android</string>
+    <string name="section_ddc">ViPER-DDC</string>
+    <string name="label_tube_model_12ax7">12AX7</string>
+    <string name="label_tube_model_12au7">12AU7</string>
+    <string name="label_tube_model_6n1p">6N1P</string>
+    <string name="section_analogx">AnalogX</string>
+    <string name="clarity_mode_ozone">OZone+</string>
+    <string name="clarity_mode_xhifi">XHiFi</string>
+    <string name="eq_preset_rnb">R&amp;B</string>
+    <string name="eq_preset_rock">Rock</string>
 </resources>
