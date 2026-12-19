@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Ukrainian translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">ViPER4Android</string>
+    <string name="app_name">ViPER4Android Beta</string>
     <string name="notification_channel_name">Обробка звуку</string>
     <string name="notification_channel_description">Показується, коли ViPER4Android обробляє звук</string>
     <string name="notification_title">ViPER4Android</string>

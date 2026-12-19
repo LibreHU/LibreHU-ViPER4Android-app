@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Turkish translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">ViPER4Android</string>
+    <string name="app_name">ViPER4Android Beta</string>
     <string name="notification_channel_name">Ses işleme</string>
     <string name="notification_channel_description">ViPER4Android sesi işlerken gösterilir</string>
     <string name="notification_title">ViPER4Android</string>

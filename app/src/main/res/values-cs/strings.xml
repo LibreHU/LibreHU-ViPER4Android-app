@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Czech translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">ViPER4Android</string>
+    <string name="app_name">ViPER4Android Beta</string>
     <string name="notification_channel_name">Zpracování zvuku</string>
     <string name="notification_channel_description">Zobrazí se, když ViPER4Android zpracovává zvuk</string>
     <string name="notification_title">ViPER4Android</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Korean translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">ViPER4Android</string>
+    <string name="app_name">ViPER4Android Beta</string>
     <string name="notification_channel_name">오디오 처리</string>
     <string name="notification_channel_description">ViPER4Android가 오디오를 처리할 때 표시됨</string>
     <string name="notification_title">ViPER4Android</string>
