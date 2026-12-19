@@ -188,10 +188,6 @@
     <string name="settings_app_version">ऐप वर्ज़न</string>
     <string name="import_success">सफलतापूर्वक इंपोर्ट हुआ</string>
     <string name="import_failed">इंपोर्ट विफल</string>
-    <string name="excluded_apps_title">बाहर रखे ऐप</string>
-    <string name="excluded_apps_search">ऐप खोजें</string>
-    <string name="excluded_apps_loading">ऐप लोड हो रहे हैं…</string>
-    <string name="excluded_apps_show_system">सिस्टम ऐप दिखाएँ</string>
     <string name="update_checking">अपडेट जाँचे जा रहे हैं…</string>
     <string name="update_check_failed">अपडेट जाँच विफल: %1$s</string>
     <string name="update_up_to_date_title">अपडेट है</string>

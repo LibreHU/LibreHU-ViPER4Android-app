@@ -188,10 +188,6 @@
     <string name="settings_app_version">Versiunea aplicației</string>
     <string name="import_success">Importat cu succes</string>
     <string name="import_failed">Import eșuat</string>
-    <string name="excluded_apps_title">Aplicații excluse</string>
-    <string name="excluded_apps_search">Caută aplicații</string>
-    <string name="excluded_apps_loading">Se încarcă aplicațiile…</string>
-    <string name="excluded_apps_show_system">Arată aplicațiile de sistem</string>
     <string name="update_checking">Se caută actualizări…</string>
     <string name="update_check_failed">Căutarea actualizărilor a eșuat: %1$s</string>
     <string name="update_up_to_date_title">La zi</string>

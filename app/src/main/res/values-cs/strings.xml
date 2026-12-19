@@ -188,10 +188,6 @@
     <string name="settings_app_version">Verze aplikace</string>
     <string name="import_success">Úspěšně importováno</string>
     <string name="import_failed">Import selhal</string>
-    <string name="excluded_apps_title">Vyloučené aplikace</string>
-    <string name="excluded_apps_search">Hledat aplikace</string>
-    <string name="excluded_apps_loading">Načítání aplikací…</string>
-    <string name="excluded_apps_show_system">Zobrazit systémové aplikace</string>
     <string name="update_checking">Hledání aktualizací…</string>
     <string name="update_check_failed">Hledání aktualizací selhalo: %1$s</string>
     <string name="update_up_to_date_title">Aktuální</string>

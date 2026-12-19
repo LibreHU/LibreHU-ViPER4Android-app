@@ -188,10 +188,6 @@
     <string name="settings_app_version">Phiên bản ứng dụng</string>
     <string name="import_success">Nhập thành công</string>
     <string name="import_failed">Nhập thất bại</string>
-    <string name="excluded_apps_title">Ứng dụng bị loại trừ</string>
-    <string name="excluded_apps_search">Tìm ứng dụng</string>
-    <string name="excluded_apps_loading">Đang tải ứng dụng…</string>
-    <string name="excluded_apps_show_system">Hiện ứng dụng hệ thống</string>
     <string name="update_checking">Đang kiểm tra cập nhật…</string>
     <string name="update_check_failed">Kiểm tra cập nhật thất bại: %1$s</string>
     <string name="update_up_to_date_title">Đã mới nhất</string>

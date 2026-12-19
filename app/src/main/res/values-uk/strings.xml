@@ -188,10 +188,6 @@
     <string name="settings_app_version">Версія застосунку</string>
     <string name="import_success">Імпортовано</string>
     <string name="import_failed">Помилка імпорту</string>
-    <string name="excluded_apps_title">Виключені застосунки</string>
-    <string name="excluded_apps_search">Пошук застосунків</string>
-    <string name="excluded_apps_loading">Завантаження застосунків…</string>
-    <string name="excluded_apps_show_system">Показати системні застосунки</string>
     <string name="update_checking">Пошук оновлень…</string>
     <string name="update_check_failed">Помилка пошуку оновлень: %1$s</string>
     <string name="update_up_to_date_title">Актуальна версія</string>
