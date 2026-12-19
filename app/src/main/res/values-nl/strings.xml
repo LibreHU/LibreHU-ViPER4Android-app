@@ -188,10 +188,6 @@
     <string name="settings_app_version">App-versie</string>
     <string name="import_success">Geïmporteerd</string>
     <string name="import_failed">Importeren mislukt</string>
-    <string name="excluded_apps_title">Uitgesloten apps</string>
-    <string name="excluded_apps_search">Apps zoeken</string>
-    <string name="excluded_apps_loading">Apps laden…</string>
-    <string name="excluded_apps_show_system">Systeem-apps tonen</string>
     <string name="update_checking">Zoeken naar updates…</string>
     <string name="update_check_failed">Zoeken naar updates mislukt: %1$s</string>
     <string name="update_up_to_date_title">Bijgewerkt</string>

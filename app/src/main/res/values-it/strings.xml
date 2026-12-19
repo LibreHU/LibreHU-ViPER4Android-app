@@ -188,10 +188,6 @@
     <string name="settings_app_version">Versione dell\'app</string>
     <string name="import_success">Importazione riuscita</string>
     <string name="import_failed">Importazione non riuscita</string>
-    <string name="excluded_apps_title">App escluse</string>
-    <string name="excluded_apps_search">Cerca app</string>
-    <string name="excluded_apps_loading">Caricamento app…</string>
-    <string name="excluded_apps_show_system">Mostra app di sistema</string>
     <string name="update_checking">Ricerca aggiornamenti…</string>
     <string name="update_check_failed">Ricerca aggiornamenti non riuscita: %1$s</string>
     <string name="update_up_to_date_title">Aggiornata</string>

@@ -188,10 +188,6 @@
     <string name="settings_app_version">Versi aplikasi</string>
     <string name="import_success">Berhasil diimpor</string>
     <string name="import_failed">Impor gagal</string>
-    <string name="excluded_apps_title">Aplikasi yang dikecualikan</string>
-    <string name="excluded_apps_search">Cari aplikasi</string>
-    <string name="excluded_apps_loading">Memuat aplikasi…</string>
-    <string name="excluded_apps_show_system">Tampilkan aplikasi sistem</string>
     <string name="update_checking">Memeriksa pembaruan…</string>
     <string name="update_check_failed">Pemeriksaan pembaruan gagal: %1$s</string>
     <string name="update_up_to_date_title">Terbaru</string>

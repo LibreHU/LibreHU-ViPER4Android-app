@@ -188,10 +188,6 @@
     <string name="settings_app_version">Uygulama sürümü</string>
     <string name="import_success">İçe aktarıldı</string>
     <string name="import_failed">İçe aktarma başarısız</string>
-    <string name="excluded_apps_title">Hariç tutulan uygulamalar</string>
-    <string name="excluded_apps_search">Uygulama ara</string>
-    <string name="excluded_apps_loading">Uygulamalar yükleniyor…</string>
-    <string name="excluded_apps_show_system">Sistem uygulamalarını göster</string>
     <string name="update_checking">Güncellemeler denetleniyor…</string>
     <string name="update_check_failed">Güncelleme denetimi başarısız: %1$s</string>
     <string name="update_up_to_date_title">Güncel</string>

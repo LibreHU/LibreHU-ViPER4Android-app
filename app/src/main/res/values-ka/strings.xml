@@ -188,10 +188,6 @@
     <string name="settings_app_version">აპის ვერსია</string>
     <string name="import_success">იმპორტი წარმატებულია</string>
     <string name="import_failed">იმპორტი ვერ მოხერხდა</string>
-    <string name="excluded_apps_title">გამორიცხული აპები</string>
-    <string name="excluded_apps_search">აპების ძებნა</string>
-    <string name="excluded_apps_loading">აპები იტვირთება…</string>
-    <string name="excluded_apps_show_system">სისტემური აპების ჩვენება</string>
     <string name="update_checking">განახლებების შემოწმება…</string>
     <string name="update_check_failed">განახლების შემოწმება ვერ მოხერხდა: %1$s</string>
     <string name="update_up_to_date_title">განახლებულია</string>

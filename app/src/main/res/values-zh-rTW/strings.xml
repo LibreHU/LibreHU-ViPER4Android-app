@@ -188,10 +188,6 @@
     <string name="settings_app_version">應用程式版本</string>
     <string name="import_success">匯入成功</string>
     <string name="import_failed">匯入失敗</string>
-    <string name="excluded_apps_title">排除的應用程式</string>
-    <string name="excluded_apps_search">搜尋應用程式</string>
-    <string name="excluded_apps_loading">正在載入應用程式…</string>
-    <string name="excluded_apps_show_system">顯示系統應用程式</string>
     <string name="update_checking">正在檢查更新…</string>
     <string name="update_check_failed">檢查更新失敗：%1$s</string>
     <string name="update_up_to_date_title">已是最新版本</string>

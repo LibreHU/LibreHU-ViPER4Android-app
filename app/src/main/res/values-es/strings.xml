@@ -188,10 +188,6 @@
     <string name="settings_app_version">Versión de la app</string>
     <string name="import_success">Importado correctamente</string>
     <string name="import_failed">Error al importar</string>
-    <string name="excluded_apps_title">Apps excluidas</string>
-    <string name="excluded_apps_search">Buscar apps</string>
-    <string name="excluded_apps_loading">Cargando apps…</string>
-    <string name="excluded_apps_show_system">Mostrar apps del sistema</string>
     <string name="update_checking">Buscando actualizaciones…</string>
     <string name="update_check_failed">Error al buscar actualizaciones: %1$s</string>
     <string name="update_up_to_date_title">Al día</string>

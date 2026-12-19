@@ -188,10 +188,6 @@
     <string name="settings_app_version">เวอร์ชันแอป</string>
     <string name="import_success">นำเข้าสำเร็จ</string>
     <string name="import_failed">นำเข้าไม่สำเร็จ</string>
-    <string name="excluded_apps_title">แอปที่ยกเว้น</string>
-    <string name="excluded_apps_search">ค้นหาแอป</string>
-    <string name="excluded_apps_loading">กำลังโหลดแอป…</string>
-    <string name="excluded_apps_show_system">แสดงแอประบบ</string>
     <string name="update_checking">กำลังตรวจหาอัปเดต…</string>
     <string name="update_check_failed">ตรวจหาอัปเดตไม่สำเร็จ: %1$s</string>
     <string name="update_up_to_date_title">เป็นเวอร์ชันล่าสุด</string>
