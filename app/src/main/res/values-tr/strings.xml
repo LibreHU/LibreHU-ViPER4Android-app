@@ -272,4 +272,16 @@
     <string name="bridge_enable">Açık</string>
     <string name="bridge_band">Bant</string>
     <string name="bridge_device">Cihaz</string>
+    <string name="filter_mode_exclude">Hariç tut</string>
+    <string name="filter_mode_exclude_desc">Ses efektleri aşağıda işaretlenenler dışındaki tüm uygulamalara uygulanır.</string>
+    <string name="filter_mode_include">Dahil et</string>
+    <string name="filter_mode_include_desc">Ses efektleri YALNIZCA aşağıda işaretlenen uygulamalara uygulanır.</string>
+    <string name="per_app_filter_exclude_summary">Hariç tutma modu · %1$d hariç</string>
+    <string name="per_app_filter_include_summary">Dahil etme modu · %1$d dahil</string>
+    <string name="per_app_filter_loading">Uygulamalar yükleniyor\u2026</string>
+    <string name="per_app_filter_search">Uygulama ara</string>
+    <string name="per_app_filter_show_system">Sistem uygulamalarını göster</string>
+    <string name="per_app_filter_title">Uygulama başına ses filtresi</string>
+    <string name="settings_per_app_filter">Uygulama başına ses filtresi</string>
+    <string name="settings_per_app_filter_desc">Uygulama hariç tutma veya dahil etme kurallarını ayarla</string>
 </resources>

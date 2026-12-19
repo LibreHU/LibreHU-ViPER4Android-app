@@ -272,4 +272,16 @@
     <string name="bridge_enable">켬</string>
     <string name="bridge_band">밴드</string>
     <string name="bridge_device">기기</string>
+    <string name="filter_mode_exclude">제외</string>
+    <string name="filter_mode_exclude_desc">아래에서 선택한 앱을 제외한 모든 앱에 오디오 효과가 적용됩니다.</string>
+    <string name="filter_mode_include">포함</string>
+    <string name="filter_mode_include_desc">아래에서 선택한 앱에만 오디오 효과가 적용됩니다.</string>
+    <string name="per_app_filter_exclude_summary">제외 모드 · %1$d개 제외됨</string>
+    <string name="per_app_filter_include_summary">포함 모드 · %1$d개 포함됨</string>
+    <string name="per_app_filter_loading">앱 불러오는 중\u2026</string>
+    <string name="per_app_filter_search">앱 검색</string>
+    <string name="per_app_filter_show_system">시스템 앱 표시</string>
+    <string name="per_app_filter_title">앱별 오디오 필터</string>
+    <string name="settings_per_app_filter">앱별 오디오 필터</string>
+    <string name="settings_per_app_filter_desc">앱 제외 또는 포함 규칙 설정</string>
 </resources>

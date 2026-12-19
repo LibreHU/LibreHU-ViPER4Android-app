@@ -270,4 +270,16 @@
     <string name="clarity_mode_xhifi">XHiFi</string>
     <string name="eq_preset_rnb">R&amp;B</string>
     <string name="eq_preset_rock">Rock</string>
+    <string name="filter_mode_exclude">Exclure</string>
+    <string name="filter_mode_exclude_desc">Les effets audio s\'appliquent à toutes les applis sauf celles cochées ci-dessous.</string>
+    <string name="filter_mode_include">Inclure</string>
+    <string name="filter_mode_include_desc">Les effets audio s\'appliquent UNIQUEMENT aux applis cochées ci-dessous.</string>
+    <string name="per_app_filter_exclude_summary">Mode exclusion · %1$d exclue(s)</string>
+    <string name="per_app_filter_include_summary">Mode inclusion · %1$d incluse(s)</string>
+    <string name="per_app_filter_loading">Chargement des applis\u2026</string>
+    <string name="per_app_filter_search">Rechercher une appli</string>
+    <string name="per_app_filter_show_system">Afficher les applis système</string>
+    <string name="per_app_filter_title">Filtrage audio par appli</string>
+    <string name="settings_per_app_filter">Filtrage audio par appli</string>
+    <string name="settings_per_app_filter_desc">Choisir les applis à exclure ou à inclure</string>
 </resources>

@@ -272,4 +272,16 @@
     <string name="bridge_enable">चालू</string>
     <string name="bridge_band">बैंड</string>
     <string name="bridge_device">डिवाइस</string>
+    <string name="filter_mode_exclude">बाहर रखें</string>
+    <string name="filter_mode_exclude_desc">नीचे चुने गए ऐप्स को छोड़कर सभी ऐप्स पर ऑडियो इफ़ेक्ट लागू होते हैं।</string>
+    <string name="filter_mode_include">शामिल करें</string>
+    <string name="filter_mode_include_desc">ऑडियो इफ़ेक्ट केवल नीचे चुने गए ऐप्स पर लागू होते हैं।</string>
+    <string name="per_app_filter_exclude_summary">बाहर रखने का मोड · %1$d बाहर</string>
+    <string name="per_app_filter_include_summary">शामिल करने का मोड · %1$d शामिल</string>
+    <string name="per_app_filter_loading">ऐप्स लोड हो रहे हैं\u2026</string>
+    <string name="per_app_filter_search">ऐप्स खोजें</string>
+    <string name="per_app_filter_show_system">सिस्टम ऐप्स दिखाएँ</string>
+    <string name="per_app_filter_title">हर ऐप के लिए ऑडियो फ़िल्टर</string>
+    <string name="settings_per_app_filter">हर ऐप के लिए ऑडियो फ़िल्टर</string>
+    <string name="settings_per_app_filter_desc">ऐप्स को बाहर रखने या शामिल करने के नियम सेट करें</string>
 </resources>

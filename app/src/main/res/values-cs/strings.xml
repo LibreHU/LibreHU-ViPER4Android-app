@@ -272,4 +272,16 @@
     <string name="bridge_enable">Zapnuto</string>
     <string name="bridge_band">Pásmo</string>
     <string name="bridge_device">Zařízení</string>
+    <string name="filter_mode_exclude">Vyloučit</string>
+    <string name="filter_mode_exclude_desc">Zvukové efekty se použijí na všechny aplikace kromě níže zaškrtnutých.</string>
+    <string name="filter_mode_include">Zahrnout</string>
+    <string name="filter_mode_include_desc">Zvukové efekty se použijí POUZE na níže zaškrtnuté aplikace.</string>
+    <string name="per_app_filter_exclude_summary">Režim vyloučení · vyloučeno: %1$d</string>
+    <string name="per_app_filter_include_summary">Režim zahrnutí · zahrnuto: %1$d</string>
+    <string name="per_app_filter_loading">Načítání aplikací\u2026</string>
+    <string name="per_app_filter_search">Hledat aplikace</string>
+    <string name="per_app_filter_show_system">Zobrazit systémové aplikace</string>
+    <string name="per_app_filter_title">Filtrování zvuku podle aplikace</string>
+    <string name="settings_per_app_filter">Filtrování zvuku podle aplikace</string>
+    <string name="settings_per_app_filter_desc">Nastavit pravidla vyloučení nebo zahrnutí aplikací</string>
 </resources>

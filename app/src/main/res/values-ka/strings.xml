@@ -272,4 +272,16 @@
     <string name="bridge_enable">ჩართული</string>
     <string name="bridge_band">ზოლი</string>
     <string name="bridge_device">მოწყობილობა</string>
+    <string name="filter_mode_exclude">გამორიცხვა</string>
+    <string name="filter_mode_exclude_desc">აუდიო ეფექტები ყველა აპზე ვრცელდება, გარდა ქვემოთ მონიშნულებისა.</string>
+    <string name="filter_mode_include">ჩართვა</string>
+    <string name="filter_mode_include_desc">აუდიო ეფექტები ვრცელდება მხოლოდ ქვემოთ მონიშნულ აპებზე.</string>
+    <string name="per_app_filter_exclude_summary">გამორიცხვის რეჟიმი · გამორიცხულია %1$d</string>
+    <string name="per_app_filter_include_summary">ჩართვის რეჟიმი · ჩართულია %1$d</string>
+    <string name="per_app_filter_loading">აპები იტვირთება\u2026</string>
+    <string name="per_app_filter_search">აპების ძიება</string>
+    <string name="per_app_filter_show_system">სისტემური აპების ჩვენება</string>
+    <string name="per_app_filter_title">აუდიოს ფილტრი აპების მიხედვით</string>
+    <string name="settings_per_app_filter">აუდიოს ფილტრი აპების მიხედვით</string>
+    <string name="settings_per_app_filter_desc">აპების გამორიცხვის ან ჩართვის წესების დაყენება</string>
 </resources>

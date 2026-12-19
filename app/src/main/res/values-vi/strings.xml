@@ -272,4 +272,16 @@
     <string name="bridge_enable">Bật</string>
     <string name="bridge_band">Dải</string>
     <string name="bridge_device">Thiết bị</string>
+    <string name="filter_mode_exclude">Loại trừ</string>
+    <string name="filter_mode_exclude_desc">Hiệu ứng âm thanh áp dụng cho mọi ứng dụng, trừ các ứng dụng được chọn bên dưới.</string>
+    <string name="filter_mode_include">Bao gồm</string>
+    <string name="filter_mode_include_desc">Hiệu ứng âm thanh CHỈ áp dụng cho các ứng dụng được chọn bên dưới.</string>
+    <string name="per_app_filter_exclude_summary">Chế độ loại trừ · %1$d đã loại trừ</string>
+    <string name="per_app_filter_include_summary">Chế độ bao gồm · %1$d đã bao gồm</string>
+    <string name="per_app_filter_loading">Đang tải ứng dụng\u2026</string>
+    <string name="per_app_filter_search">Tìm ứng dụng</string>
+    <string name="per_app_filter_show_system">Hiện ứng dụng hệ thống</string>
+    <string name="per_app_filter_title">Lọc âm thanh theo ứng dụng</string>
+    <string name="settings_per_app_filter">Lọc âm thanh theo ứng dụng</string>
+    <string name="settings_per_app_filter_desc">Đặt quy tắc loại trừ hoặc bao gồm ứng dụng</string>
 </resources>
