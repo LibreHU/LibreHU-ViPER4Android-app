@@ -272,4 +272,16 @@
     <string name="bridge_enable">Pornit</string>
     <string name="bridge_band">Bandă</string>
     <string name="bridge_device">Dispozitiv</string>
+    <string name="filter_mode_exclude">Exclude</string>
+    <string name="filter_mode_exclude_desc">Efectele audio se aplică tuturor aplicațiilor, cu excepția celor bifate mai jos.</string>
+    <string name="filter_mode_include">Include</string>
+    <string name="filter_mode_include_desc">Efectele audio se aplică DOAR aplicațiilor bifate mai jos.</string>
+    <string name="per_app_filter_exclude_summary">Mod excludere · %1$d excluse</string>
+    <string name="per_app_filter_include_summary">Mod includere · %1$d incluse</string>
+    <string name="per_app_filter_loading">Se încarcă aplicațiile\u2026</string>
+    <string name="per_app_filter_search">Caută aplicații</string>
+    <string name="per_app_filter_show_system">Afișează aplicațiile de sistem</string>
+    <string name="per_app_filter_title">Filtrare audio pe aplicație</string>
+    <string name="settings_per_app_filter">Filtrare audio pe aplicație</string>
+    <string name="settings_per_app_filter_desc">Configurează regulile de excludere sau includere a aplicațiilor</string>
 </resources>

@@ -272,4 +272,16 @@
     <string name="bridge_enable">Aktif</string>
     <string name="bridge_band">Band</string>
     <string name="bridge_device">Perangkat</string>
+    <string name="filter_mode_exclude">Kecualikan</string>
+    <string name="filter_mode_exclude_desc">Efek audio diterapkan ke semua aplikasi kecuali yang dicentang di bawah.</string>
+    <string name="filter_mode_include">Sertakan</string>
+    <string name="filter_mode_include_desc">Efek audio HANYA diterapkan ke aplikasi yang dicentang di bawah.</string>
+    <string name="per_app_filter_exclude_summary">Mode kecualikan · %1$d dikecualikan</string>
+    <string name="per_app_filter_include_summary">Mode sertakan · %1$d disertakan</string>
+    <string name="per_app_filter_loading">Memuat aplikasi\u2026</string>
+    <string name="per_app_filter_search">Cari aplikasi</string>
+    <string name="per_app_filter_show_system">Tampilkan aplikasi sistem</string>
+    <string name="per_app_filter_title">Penyaringan audio per aplikasi</string>
+    <string name="settings_per_app_filter">Penyaringan audio per aplikasi</string>
+    <string name="settings_per_app_filter_desc">Atur aturan pengecualian atau penyertaan aplikasi</string>
 </resources>

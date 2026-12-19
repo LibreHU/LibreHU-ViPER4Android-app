@@ -21,10 +21,14 @@ import com.llsl.viper4android.data.model.DsPreset
 import com.llsl.viper4android.data.model.EqPreset
 import com.llsl.viper4android.data.model.Preset
 import com.llsl.viper4android.data.repository.ViperRepository
+import com.llsl.viper4android.data.repository.ViperRepository.Companion.FILTER_MODE_EXCLUDE
+import com.llsl.viper4android.data.repository.ViperRepository.Companion.FILTER_MODE_INCLUDE
+import com.llsl.viper4android.data.repository.ViperRepository.Companion.PREF_APP_FILTER_MODE
 import com.llsl.viper4android.data.repository.ViperRepository.Companion.PREF_AUTO_START
 import com.llsl.viper4android.data.repository.ViperRepository.Companion.PREF_DEBUG_MODE
 import com.llsl.viper4android.data.repository.ViperRepository.Companion.PREF_EXCLUDED_APPS
 import com.llsl.viper4android.data.repository.ViperRepository.Companion.PREF_GLOBAL_MODE
+import com.llsl.viper4android.data.repository.ViperRepository.Companion.PREF_INCLUDED_APPS
 import com.llsl.viper4android.data.repository.ViperRepository.Companion.PREF_MASTER_ENABLE
 import com.llsl.viper4android.effect.BoolListPref
 import com.llsl.viper4android.effect.BoolPref
@@ -149,6 +153,12 @@ class MainViewModel
         val excludedApps: StateFlow<Set<String>>
             field: MutableStateFlow<Set<String>> = MutableStateFlow(emptySet())
 
+        val includedApps: StateFlow<Set<String>>
+            field: MutableStateFlow<Set<String>> = MutableStateFlow(emptySet())
+
+        val appFilterMode: StateFlow<String>
+            field: MutableStateFlow<String> = MutableStateFlow(FILTER_MODE_EXCLUDE)
+
         val updateState: StateFlow<UpdateState>
             field: MutableStateFlow<UpdateState> = MutableStateFlow(UpdateState())
 
@@ -184,7 +194,7 @@ class MainViewModel
             viewModelScope.launch {
                 loadSettingsPreferences()
                 uiState.update { loadEffectStateFromPrefs(repository, it) }
-                val dbName = repository.getDeviceSettings(initialDevice.id)?.deviceName ?: initialDevice.name
+                val dbName = repository.getDeviceSettings(initialDevice)?.deviceName ?: initialDevice.name
                 uiState.update { it.copy(activeDeviceName = dbName, activeDeviceId = initialDevice.id) }
                 loadEqPresetsForBandCount(uiState.value.eq.bandCount)
                 loadDsPresets()
@@ -194,8 +204,8 @@ class MainViewModel
                 audioOutputDetector.activeDevice.collect { device ->
                     val currentId = uiState.value.activeDeviceId
                     if (device.id != currentId) {
-                        val dbName2 = repository.getDeviceSettings(device.id)?.deviceName ?: device.name
-                        uiState.update { it.copy(activeDeviceName = dbName2, activeDeviceId = device.id) }
+                        val deviceName = repository.getDeviceSettings(device)?.deviceName ?: device.name
+                        uiState.update { it.copy(activeDeviceName = deviceName, activeDeviceId = device.id) }
                         loadDeviceSettings(device)
                     }
                     ensureDeviceEntry(device)
@@ -365,6 +375,12 @@ class MainViewModel
             aidlModeEnabled.value = repository.aidlMode
             viewModelScope.launch {
                 repository.getStringSetPreference(PREF_EXCLUDED_APPS).collect { excludedApps.value = it }
+            }
+            viewModelScope.launch {
+                repository.getStringSetPreference(PREF_INCLUDED_APPS).collect { includedApps.value = it }
+            }
+            viewModelScope.launch {
+                repository.getAppFilterMode().collect { appFilterMode.value = it }
             }
         }
 
@@ -974,7 +990,7 @@ class MainViewModel
             val existing = repository.getDeviceSettings(device.id)
             if (existing == null) {
                 val state = uiState.value
-                repository.saveDeviceSettings(
+                repository.insertDeviceSettingsIfAbsent(
                     DeviceSettings(
                         deviceId = device.id,
                         deviceName = device.name,
@@ -1565,6 +1581,20 @@ class MainViewModel
             val next = if (excluded) excludedApps.value + packageName else excludedApps.value - packageName
             excludedApps.value = next
             viewModelScope.launch { repository.setStringSetPreference(PREF_EXCLUDED_APPS, next) }
+        }
+
+        fun setAppIncluded(
+            packageName: String,
+            included: Boolean,
+        ) {
+            val next = if (included) includedApps.value + packageName else includedApps.value - packageName
+            includedApps.value = next
+            viewModelScope.launch { repository.setStringSetPreference(PREF_INCLUDED_APPS, next) }
+        }
+
+        fun setAppFilterMode(mode: String) {
+            appFilterMode.value = mode
+            viewModelScope.launch { repository.setAppFilterMode(mode) }
         }
 
         fun loadInstalledApps(onLoaded: (List<InstalledAppInfo>) -> Unit) {

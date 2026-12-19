@@ -272,4 +272,16 @@
     <string name="bridge_enable">เปิด</string>
     <string name="bridge_band">ย่าน</string>
     <string name="bridge_device">อุปกรณ์</string>
+    <string name="filter_mode_exclude">ไม่รวม</string>
+    <string name="filter_mode_exclude_desc">ใช้เอฟเฟกต์เสียงกับทุกแอป ยกเว้นแอปที่เลือกไว้ด้านล่าง</string>
+    <string name="filter_mode_include">รวม</string>
+    <string name="filter_mode_include_desc">ใช้เอฟเฟกต์เสียงกับแอปที่เลือกไว้ด้านล่างเท่านั้น</string>
+    <string name="per_app_filter_exclude_summary">โหมดไม่รวม · ไม่รวม %1$d แอป</string>
+    <string name="per_app_filter_include_summary">โหมดรวม · รวม %1$d แอป</string>
+    <string name="per_app_filter_loading">กำลังโหลดแอป\u2026</string>
+    <string name="per_app_filter_search">ค้นหาแอป</string>
+    <string name="per_app_filter_show_system">แสดงแอประบบ</string>
+    <string name="per_app_filter_title">ตัวกรองเสียงรายแอป</string>
+    <string name="settings_per_app_filter">ตัวกรองเสียงรายแอป</string>
+    <string name="settings_per_app_filter_desc">ตั้งค่ากฎการไม่รวมหรือรวมแอป</string>
 </resources>

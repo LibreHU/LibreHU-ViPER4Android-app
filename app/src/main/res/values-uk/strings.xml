@@ -272,4 +272,16 @@
     <string name="bridge_enable">Увімкнено</string>
     <string name="bridge_band">Смуга</string>
     <string name="bridge_device">Пристрій</string>
+    <string name="filter_mode_exclude">Виключити</string>
+    <string name="filter_mode_exclude_desc">Звукові ефекти застосовуються до всіх застосунків, крім позначених нижче.</string>
+    <string name="filter_mode_include">Включити</string>
+    <string name="filter_mode_include_desc">Звукові ефекти застосовуються ЛИШЕ до позначених нижче застосунків.</string>
+    <string name="per_app_filter_exclude_summary">Режим виключення · виключено: %1$d</string>
+    <string name="per_app_filter_include_summary">Режим включення · включено: %1$d</string>
+    <string name="per_app_filter_loading">Завантаження застосунків\u2026</string>
+    <string name="per_app_filter_search">Пошук застосунків</string>
+    <string name="per_app_filter_show_system">Показати системні застосунки</string>
+    <string name="per_app_filter_title">Фільтр звуку для застосунків</string>
+    <string name="settings_per_app_filter">Фільтр звуку для застосунків</string>
+    <string name="settings_per_app_filter_desc">Налаштувати правила виключення або включення застосунків</string>
 </resources>

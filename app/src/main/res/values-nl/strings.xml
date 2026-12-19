@@ -272,4 +272,16 @@
     <string name="bridge_enable">Aan</string>
     <string name="bridge_band">Band</string>
     <string name="bridge_device">Apparaat</string>
+    <string name="filter_mode_exclude">Uitsluiten</string>
+    <string name="filter_mode_exclude_desc">Audio-effecten gelden voor alle apps behalve de hieronder aangevinkte.</string>
+    <string name="filter_mode_include">Opnemen</string>
+    <string name="filter_mode_include_desc">Audio-effecten gelden ALLEEN voor de hieronder aangevinkte apps.</string>
+    <string name="per_app_filter_exclude_summary">Uitsluitmodus · %1$d uitgesloten</string>
+    <string name="per_app_filter_include_summary">Opneemmodus · %1$d opgenomen</string>
+    <string name="per_app_filter_loading">Apps laden\u2026</string>
+    <string name="per_app_filter_search">Apps zoeken</string>
+    <string name="per_app_filter_show_system">Systeem-apps tonen</string>
+    <string name="per_app_filter_title">Audiofilter per app</string>
+    <string name="settings_per_app_filter">Audiofilter per app</string>
+    <string name="settings_per_app_filter_desc">Regels instellen om apps uit te sluiten of op te nemen</string>
 </resources>

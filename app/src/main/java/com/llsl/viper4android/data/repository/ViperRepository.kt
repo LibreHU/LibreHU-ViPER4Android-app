@@ -9,6 +9,7 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
+import com.llsl.viper4android.audio.AudioDevice
 import com.llsl.viper4android.data.dao.DeviceSettingsDao
 import com.llsl.viper4android.data.dao.DsPresetDao
 import com.llsl.viper4android.data.dao.EqPresetDao
@@ -69,6 +70,18 @@ class ViperRepository
         fun getAllDeviceSettings(): Flow<List<DeviceSettings>> = deviceSettingsDao.getAll()
 
         suspend fun getDeviceSettings(deviceId: String): DeviceSettings? = deviceSettingsDao.getByDeviceId(deviceId)
+
+        suspend fun getDeviceSettings(device: AudioDevice): DeviceSettings? {
+            val saved = getDeviceSettings(device.id)
+            val legacyId = device.legacyUsbId
+            if (saved != null || legacyId == null) return saved
+
+            // Carry forward a legacy profile only when its saved name matches the USB product.
+            deviceSettingsDao.migrateUsbProfile(legacyId, device.id, device.name)
+            return getDeviceSettings(device.id)
+        }
+
+        suspend fun insertDeviceSettingsIfAbsent(settings: DeviceSettings) = deviceSettingsDao.insertIfAbsent(settings)
 
         suspend fun saveDeviceSettings(settings: DeviceSettings) = deviceSettingsDao.upsert(settings)
 
@@ -206,6 +219,12 @@ class ViperRepository
             dataStore.edit { it[stringPreferencesKey(key)] = value.joinToString("\n") }
         }
 
+        fun getAppFilterMode(): Flow<String> = getStringPreference(PREF_APP_FILTER_MODE, FILTER_MODE_EXCLUDE)
+
+        suspend fun setAppFilterMode(mode: String) {
+            setStringPreference(PREF_APP_FILTER_MODE, mode)
+        }
+
         @Volatile private var initDone = false
         private val initMutex = Mutex()
 
@@ -236,5 +255,10 @@ class ViperRepository
             const val PREF_DEBUG_MODE = "debug_mode"
             const val PREF_V2_INITIALIZED = "v2_initialized"
             const val PREF_EXCLUDED_APPS = "excluded_apps"
+            const val PREF_INCLUDED_APPS = "included_apps"
+            const val PREF_APP_FILTER_MODE = "app_filter_mode"
+
+            const val FILTER_MODE_EXCLUDE = "exclude"
+            const val FILTER_MODE_INCLUDE = "include"
         }
     }

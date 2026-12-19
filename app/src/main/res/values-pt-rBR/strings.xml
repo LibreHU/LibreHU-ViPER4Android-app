@@ -272,4 +272,16 @@
     <string name="bridge_enable">Ativado</string>
     <string name="bridge_band">Banda</string>
     <string name="bridge_device">Dispositivo</string>
+    <string name="filter_mode_exclude">Excluir</string>
+    <string name="filter_mode_exclude_desc">Os efeitos de áudio se aplicam a todos os apps, exceto os marcados abaixo.</string>
+    <string name="filter_mode_include">Incluir</string>
+    <string name="filter_mode_include_desc">Os efeitos de áudio se aplicam SOMENTE aos apps marcados abaixo.</string>
+    <string name="per_app_filter_exclude_summary">Modo exclusão · %1$d excluídos</string>
+    <string name="per_app_filter_include_summary">Modo inclusão · %1$d incluídos</string>
+    <string name="per_app_filter_loading">Carregando apps\u2026</string>
+    <string name="per_app_filter_search">Pesquisar apps</string>
+    <string name="per_app_filter_show_system">Mostrar apps do sistema</string>
+    <string name="per_app_filter_title">Filtro de áudio por app</string>
+    <string name="settings_per_app_filter">Filtro de áudio por app</string>
+    <string name="settings_per_app_filter_desc">Configurar regras de exclusão ou inclusão de apps</string>
 </resources>
